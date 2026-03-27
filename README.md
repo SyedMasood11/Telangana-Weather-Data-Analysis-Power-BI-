@@ -1,0 +1,1 @@
+Power BI project analyzing Telangana weather data (Jan 2021–2024), covering rainfall, temperature, humidity, and more across cities and districts. Highlights regional and time-based trends to provide clear insights into climate patterns across the state
